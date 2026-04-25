@@ -1,5 +1,7 @@
 # Semantic Analysis and Support Assistant App
 
+Contribution by Dyuti Saini
+
 This Streamlit app predicts the **category of a user comment** (e.g., Support, Praise, Emotional, Toxic, Constructive Critisism, Spam etc.) and optionally generates a **positive reply** for the comment using **Google's Gemini API**. It supports **single comment input** as well as **batch prediction from CSV files**.  
 
 ---
